@@ -1,0 +1,40 @@
+# Python virtual environment
+driver_env/
+venv/
+.env/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Model weights & datasets
+*.pt
+*.h5
+*.onnx
+*.pb
+*.tflite
+*.ckpt
+*.npy
+*.npz
+*.csv
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.png
+
+# Temporary files
+*.zip
+*.tar
+*.gz
